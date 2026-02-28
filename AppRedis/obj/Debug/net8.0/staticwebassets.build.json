@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "pChcqd7FaiHfaZRuU9esnQ5aWzApjIcEW/knA/QGsVg=",
+  "Source": "AppRedis",
+  "BasePath": "_content/AppRedis",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
